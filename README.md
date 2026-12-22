@@ -3,8 +3,9 @@
 **Computer Science Student @ Universidad de Valladolid (UVa)** · **Software Engineer**  
 Focused on Backend, Full-Stack, and Cloud systems in production.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0B0D10?style=for-the-badge&logo=vercel&logoColor=white)](https://jmpahino.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josemariapahino/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jmpahino13@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hola@jmpahino.dev)
 
 ---
 
